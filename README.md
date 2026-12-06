@@ -6,7 +6,7 @@ QueueFlow is a Java TCP client-server application for managing a simple service 
 
 - Multiple clients can connect to the server at the same time.
 - Each `TOKEN` request receives a unique token number, starting at `101`.
-- Clients can view the current serving token, number of people waiting, and estimated wait.
+- Clients can view the current serving token, number of people waiting, and estimated wait. 
 - Clients can check the position and estimated wait for a token.
 - The server broadcasts queue updates and the currently served token to connected clients.
 - An administrator can advance the queue or stop the server from the server console.
